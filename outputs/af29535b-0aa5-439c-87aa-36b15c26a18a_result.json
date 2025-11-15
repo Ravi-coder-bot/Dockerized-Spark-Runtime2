@@ -1,0 +1,30 @@
+{
+    "job_id": "af29535b-0aa5-439c-87aa-36b15c26a18a",
+    "top_customers": [
+        {
+            "customer_id": "C103",
+            "name": "Charlie Brown",
+            "total_revenue": 130.0
+        },
+        {
+            "customer_id": "C101",
+            "name": "Alice Smith",
+            "total_revenue": 120.0
+        },
+        {
+            "customer_id": "C102",
+            "name": "Bob Johnson",
+            "total_revenue": 100.0
+        }
+    ],
+    "monthly_revenue": [
+        {
+            "month": "2025-01",
+            "monthly_revenue": 170.0
+        },
+        {
+            "month": "2025-02",
+            "monthly_revenue": 180.0
+        }
+    ]
+}

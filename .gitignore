@@ -1,0 +1,9 @@
+.env
+orchestrator/app/data/
+orchestrator/app/logs/
+orchestrator/app/outputs/
+orchestrator/app/jobs/
+*.mp4
+*.mov
+*.avi
+a-demo-vedio/
